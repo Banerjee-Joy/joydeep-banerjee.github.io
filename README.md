@@ -1,2 +1,2 @@
-# joydeep-banerjee.github.io
+# Joydeep Banerjee
 Academic and Research Portfolio
